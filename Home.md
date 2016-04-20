@@ -2,14 +2,14 @@
 
 ###Client Command:
 
-`./robotClient <IP address> <port> <robot id> <length of a side> <number of sides>`
-- robot id is usually 0
-- IP is loopback address so 127.0.0.1
+`./robotClient <IP_address/hostname> <port> <robot_id> <length of a side> <number of sides>`
+- robot_id is usually 0
+- IP is loopback address so 127.0.0.1, only use one: either IP _or_ hostname
 - 4 <= N <= 8
 
 ###Server Command:
-`./robotServer <port> <Ip address/hostname> <robot id> <image id>`
+`./robotServer <port> <IP_address/hostname> <robot id> <image id>`
 - port is the same as the client
-- IP is 158.85.106.197
-- robot id is normally 0
-- image id is normally 0
+- IP is 158.85.106.197, only use one: either IP _or_ hostname
+- robot_id is normally 0
+- image_id is normally 0
