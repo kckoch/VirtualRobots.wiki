@@ -18,7 +18,7 @@ This is a project in collaboration with Group 8.
 - 4 <= N <= 8
 
 ###Server Command:
-`./robotServer <port> <IP_address/hostname> <robot id> <image id>`
+`./robotServer <port> <IP_address/hostname> <robot_id> <image_id>`
 - port is the same as the client
 - IP is 158.85.106.197, only use one: either IP _or_ hostname
 - robot_id is normally 0
