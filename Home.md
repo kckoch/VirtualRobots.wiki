@@ -8,6 +8,8 @@ This is a project in collaboration with Group 8.
 - Andrew Criminski
 - Dalton Randal
 
+##To Run the Code
+
 ###Client Command:
 
 `./robotClient <IP_address/hostname> <port> <robot_id> <length of a side> <number of sides>`
