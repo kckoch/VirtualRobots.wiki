@@ -1,5 +1,13 @@
 #Welcome to the RemysFuntimeRepo wiki!
 
+This is a project in collaboration with Group 8.
+
+##Group 2 Members
+- Kyra Koch
+- TJ Wills
+- Andrew Criminski
+- Dalton Randal
+
 ###Client Command:
 
 `./robotClient <IP_address/hostname> <port> <robot_id> <length of a side> <number of sides>`
