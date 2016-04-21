@@ -14,7 +14,7 @@ This is a project in collaboration with Group 8.
 
 `./robotClient <IP_address/hostname> <port> <robot_id> <length of a side> <number of sides>`
 - robot_id is usually 1 (according to Remy in class)
-- IP is loopback address so 127.0.0.1, only use one: either IP _or_ hostname
+- IP is loopback address so 127.0.0.1, but can be a different ip. Only use one: either IP _or_ hostname
 - 4 <= N <= 8
 
 ###Server Command:
