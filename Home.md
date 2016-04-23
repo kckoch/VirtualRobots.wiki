@@ -1,6 +1,6 @@
 #Welcome to the RemysFuntimeRepo wiki!
 
-This is a project in collaboration with Group 8.
+This is a project in collaboration with Group 1 and 8.
 
 ##Group 2 Members
 - Kyra Koch
