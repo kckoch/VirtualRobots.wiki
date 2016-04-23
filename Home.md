@@ -22,4 +22,4 @@ This is a project in collaboration with Group 8.
 - port is the same as the client
 - IP is 158.85.106.197, only use one: either IP _or_ hostname
 - robot_id is normally 1
-- image_id is normally 0
+- image_id is normally 1
